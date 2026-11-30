@@ -1565,7 +1565,7 @@
     "annoUscita": 2014,
     "annoGiocato": 2026,
     "copertina": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20tq.webp",
-    "stato": "Sospeso"
+    "stato": "In corso"
   },
   {
     "titolo": "Borderlands: The Pre-Sequel - L'Assalto dell'Holodome",
@@ -5444,11 +5444,12 @@
     "id": 351,
     "saga": "Jak Saga",
     "titolo": "Jak II",
-    "piattaforma": "PS3",
+    "piattaforma": "PS3, PS4",
     "annoUscita": 2003,
-    "annoGiocato": 2015,
+    "annoGiocato": "2015, 2026",
     "copertina": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2agi.webp",
-    "stato": "Completato"
+    "stato": "In corso",
+    "note": "Rigiocato"
   },
   {
     "id": 353,
