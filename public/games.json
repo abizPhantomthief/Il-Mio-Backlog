@@ -5448,7 +5448,7 @@
     "annoUscita": 2003,
     "annoGiocato": "2015, 2026",
     "copertina": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2agi.webp",
-    "stato": "In corso",
+    "stato": "Completato",
     "note": "Rigiocato"
   },
   {
@@ -6479,6 +6479,22 @@
     "annoGiocato": null,
     "copertina": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8dva.webp",
     "stato": "Non Giocato"
+  },
+  {
+    "titolo": "Marvel Cosmic Invasion",
+    "copertina": "https://images.igdb.com/igdb/image/upload/t_cover_big/coakkw.webp",
+    "saga": "",
+    "annoUscita": 2025,
+    "annoGiocato": null,
+    "piattaforma": "",
+    "stato": "Non Giocato",
+    "note": "",
+    "categoria": "",
+    "pinned": false,
+    "dlcType": "",
+    "parentId": null,
+    "includeInCount": false,
+    "id": 1797025610424
   },
   {
     "titolo": "Marvel Tōkon: Fighting Souls",
@@ -11025,7 +11041,7 @@
     "id": 1773054914566
   },
   {
-    "titolo": "The Adventures of Elliot: The Millenium Tales",
+    "titolo": "The Adventures of Elliot: The Millennium Tales",
     "copertina": "https://images.igdb.com/igdb/image/upload/t_cover_big/coblri.webp",
     "saga": "",
     "annoUscita": 2026,
